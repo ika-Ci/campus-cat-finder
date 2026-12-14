@@ -1,16 +1,25 @@
 # Campus Cat Finder
 
-Download index.html and open it in a browser. All media are embedded. No installation, server, API or network access is required. A GitHub file page shows source or a download option, so link the local HTML file from PowerPoint for an offline presentation.
+AIE1901 · A campus cat identification demo with six illustrated profiles and volunteer review.
 
-## Two-minute walkthrough
+**Run offline** — Download [index.html](../../raw/main/index.html) and open it in a browser. All photos and illustrations are embedded. No API key, server, or installation is needed.
 
-Press Right Arrow once at each transition. Press 1, 2 or 3 to change prompt versions on a case. Escape closes a dialog or returns home.
+## Prompt replay
 
-1. Home and photo picker (20 seconds). Six registered cats, three reference photos each. The illustrations are for navigation only.
-2. T20, baseline (25 seconds). Compare the white bib with the solid black chest of cat06. Open its profile to check.
-3. T20, R3 (25 seconds). A match must have a distinctive marking in the same place and shape. The model returns UNKNOWN.
-4. T20, R10 (20 seconds). Read the recorded observation about the white bib.
-5. T06, R10 (20 seconds). The rear view hides distinguishing details. A known cat is rejected.
-6. Results (25 seconds). R3 gets 20 of 23 correct. R10 rejects four of five strangers but also rejects four registered-cat photos.
+Choose **Try a sighting**. Use the on-screen buttons or the right and left arrow keys to inspect the original prompt, show the revision and reveal the recorded prediction. Escape closes a dialog or returns home.
 
-T12 is an optional extra example. This is a curated replay of the team's AIE1901 report, Table 3, sections 4–6 and the prompt appendix. Individual labels are based on the case descriptions and reported error breakdowns. The R3 result for T06 is not individually documented here. The interface distinguishes commentary from quoted evidence. Photos are from the project archive and may differ in framing from model inputs.
+Each experimental round used one prompt across all 23 test photos. These three replays show selected comparisons from our Gemini 3.5 Flash-Lite experiment.
+
+| Sighting | Comparison | Result |
+| --- | --- | --- |
+| T20 · Tuxedo cat | Baseline → R3 | A mistaken match becomes a correct rejection. |
+| T12 · Dim close-up | Baseline → R1 | The local marking prompt recovers the registered cat. |
+| T06 · Distant tabby | R9 → R10 | A correct match becomes a false rejection. Both the matching rule and output instructions changed. |
+
+The prompt text is drawn from the project report. R9 and R10 display output excerpts. Photo close-ups illustrate comparisons and do not identify the model’s internal reasoning.
+
+## Volunteer review
+
+All three sightings in this view use the same R10 prompt. A volunteer can confirm or correct a suggestion, mark a cat as unregistered, or request more evidence. Only a confirmed decision sets a final ID. Decisions remain in memory until the page reloads and do not alter experimental results.
+
+This is an offline replay of recorded predictions. It does not process new uploads or save live campus records.
