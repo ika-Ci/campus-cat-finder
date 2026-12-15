@@ -20,6 +20,6 @@ The prompt text is drawn from the project report. R9 and R10 display output exce
 
 ## Volunteer review
 
-All three sightings in this view use the same R10 prompt. A volunteer can confirm or correct a suggestion, mark a cat as unregistered, or request more evidence. Only a confirmed decision sets a final ID. Decisions remain in memory until the page reloads and do not alter experimental results.
+All three sightings in this view use the same R10 prompt. A volunteer can confirm or correct a suggestion, mark a cat as unregistered, or request more evidence. Only a confirmed decision sets a final ID. Decisions are shared by sighting across Prompt replay and Volunteer review. They remain in memory until the page reloads and do not alter experimental results.
 
 This is an offline replay of recorded predictions. It does not process new uploads or save live campus records.
